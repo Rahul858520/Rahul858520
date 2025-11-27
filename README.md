@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hi — I'm Rahul Ekadi  
 
-<!--
-**Rahul858520/Rahul858520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.Sc. CS | Web Developer (C#/.NET, Bootstrap, SQL) | Nashik, India**  
 
-Here are some ideas to get you started:
+I build modern, responsive and accessible web applications — from design to deployment — with clean code, thoughtful UI/UX and robust backend logic.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔭 What I Do  
+- Front‑end & back‑end web development: HTML, CSS, Bootstrap, JavaScript, C#/.NET, SQL  
+- Building full‑stack web applications: UI, APIs, data modeling & storage  
+- Version control & collaboration with Git & GitHub  
+
+---
+
+## 🛠 Tech Stack  
+
+**Frontend:** HTML · CSS · Bootstrap · JavaScript  
+**Backend / Database:** C#, .NET · SQL · APIs & Data Modeling  
+**Tools & Workflow:** Git, GitHub, VS Code  
+
+---
+
+## 📂 Selected Projects  
+
+- **Bits and Bytes Services** — Company website for a local tech‑services firm. Responsive UI + clean layout + contact form & CMS integration.  
+- **Car Rental Website** — Client‑facing booking website: search, listings, booking flow & user interface.  
+- **Event Management System** — Admin console for creating events, managing registrations, and generating reports.  
+
+*(See more projects in repositories section)*  
+
+---
+
+## 📄 Education & Experience  
+
+- **M.Sc. (Computer Application)** — 2025, CGPA 8.27  
+- **B.Sc. (Computer Science)** — 2023  
+- **Web Developer** @ Bits and Bytes Services — 2024–Present (Full‑lifecycle web development)  
+- **Intern — Front‑end Developer** @ Netleap IT — 2023–2024 (Bootstrap & real‑world projects)  
+
+---
+
+## 📫 Contact & Connect  
+
+- 📧 rahulekadi@gmail.com  
+- 🌐 Portfolio: https://rahul‑ekadi‑portfolio.netlify.app  
+- 📍 Nashik, Maharashtra, India  
+
+---
+
+> “Let’s build something amazing together.”
+
